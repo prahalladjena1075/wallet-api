@@ -8,7 +8,7 @@ import java.nio.charset.StandardCharsets;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
-/** Tiny HTTP layer on the JDK's built-in server. No libraries needed. */
+
 public class Main {
     static final WalletService service = new WalletService();
 
